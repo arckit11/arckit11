@@ -130,13 +130,13 @@ function stack(t) {
 }
 
 function stats(t, d) {
-  const items = [['commits', d.commits], ['PRs', d.prs], ['issues', d.issues], ['stars', d.stars], ['repos', d.repos]];
+  const items = [['commits', d.commits], ['PRs', d.prs], ['issues', d.issues], ['stars', d.stars], ['public repos', d.repos]].filter(([, v]) => v > 0);
   const max = Math.log(1 + Math.max(...items.map((i) => i[1]), 1));
   let b = heading(t, 24, 'stats') + text(606, 45, 'past year', { size: 17, fill: t.soft, anchor: 'end' });
   items.forEach(([name, v], i) => {
-    const x = 48 + i * 116, blocks = v ? Math.max(1, Math.round((Math.log(1 + v) / max) * 8)) : 0;
+    // columns stay centred however many there are
+    const x = 287 + (i - (items.length - 1) / 2) * (items.length < 3 ? 180 : 116), blocks = v ? Math.max(1, Math.round((Math.log(1 + v) / max) * 8)) : 0;
     for (let k = 0; k < blocks; k++) b += at('drop', 0.3 + i * 0.2 + k * 0.1, sq(x + 17, 304 - k * 26, 22, t.sq[Math.min(4, 1 + Math.floor(k / 2))]));
-    if (!blocks) b += sq(x + 17, 304, 22, t.sq[0]);
     b += at('pop', 1.4 + i * 0.2, text(x + 28, 304 - Math.max(blocks - 1, 0) * 26 - 10, v, { size: 22, bold: true, fill: t.text, anchor: 'middle' }));
     b += text(x + 28, 354, name, { size: 17, fill: t.soft, anchor: 'middle' });
   });
