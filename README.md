@@ -38,5 +38,14 @@ I like testing what happens when things fail: faults, noisy data, replayed event
 </p>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats for the past year" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Share of code by language" width="49%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contributions and longest streak in the past year" width="100%"></picture>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Everything up-to-date" width="100%"></picture>
 </p>
