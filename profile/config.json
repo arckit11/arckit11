@@ -1,0 +1,47 @@
+{
+  "username": "arckit11",
+  "name": "ARCKIT",
+  "fullName": "Arckit Arihant",
+  "role": "AI/ML and backend developer",
+  "location": "Bangalore, India",
+  "intro": [
+    "I build AI/ML and backend projects, with system design at their core.",
+    "I like testing what happens when things fail: faults, noisy data, replayed events."
+  ],
+  "about": [
+    { "msg": "building AI/ML and backend projects", "date": "now" },
+    { "msg": "designing systems that keep working when parts fail", "date": "now" },
+    { "msg": "shipped StayGone: does deleted data come back?", "date": "Dec 2026" },
+    { "msg": "shipped Surge Seat: a flash-sale booking engine", "date": "Dec 2026" },
+    { "msg": "init: first project on GitHub", "date": "May 2024" }
+  ],
+  "stack": [
+    ["Python", "python"], ["Java", "openjdk"], ["TypeScript", "typescript"], ["PyTorch", "pytorch"],
+    ["scikit-learn", "scikitlearn"], ["Hugging Face", "huggingface"], ["FastAPI", "fastapi"], ["Spring Boot", "springboot"],
+    ["Kafka", "apachekafka"], ["PostgreSQL", "postgresql"], ["Redis", "redis"], ["Docker", "docker"],
+    ["React", "react"], ["Next.js", "nextdotjs"], ["Prometheus", "prometheus"], ["Grafana", "grafana"]
+  ],
+  "projects": [
+    { "name": "StayGone", "repo": "StayGone", "featured": true, "language": "Java",
+      "lines": ["Deletes users while things fail, then checks every store for them.", "10 failure scenarios, 9 stores, guard libraries for Java and Python."],
+      "tags": ["system design", "Kafka", "PostgreSQL", "Redis"] },
+    { "name": "Surge Seat", "repo": "Ticket-Sale", "language": "Java",
+      "lines": ["Flash-sale ticket booking that stays", "correct under injected faults."],
+      "tags": ["Spring Boot", "Kafka", "Redis"] },
+    { "name": "Orchestrix", "repo": "Orchestrix", "language": "Java",
+      "lines": ["Distributed job engine. Workers take", "over when one of them crashes."],
+      "tags": ["Spring Boot", "Kafka"] },
+    { "name": "LLM Observatory", "repo": "LLM-Observability", "language": "Python",
+      "lines": ["Cost, latency and traces for every", "language model call."],
+      "tags": ["FastAPI", "Next.js", "Redis"] },
+    { "name": "Emotion Classifier", "repo": "Emotion-Classification-Fine-Tuning-Robustness-Evaluation", "language": "Python",
+      "lines": ["LoRA fine-tuned DistilBERT, tested on", "seven kinds of noisy text."],
+      "tags": ["PyTorch", "Hugging Face", "LoRA"] }
+  ],
+  "links": [
+    ["Portfolio", "https://arckit11.github.io/Portfolio/"],
+    ["GitHub", "https://github.com/arckit11"],
+    ["LinkedIn", "https://www.linkedin.com/in/arckit-arihant/"],
+    ["Email", "mailto:aarckitar021@gmail.com"]
+  ]
+}

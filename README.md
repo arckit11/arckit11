@@ -1,47 +1,42 @@
-<p align="center"><img src="banner.svg" alt="Arckit Arihant: AI, machine learning and backend engineering" width="100%"></p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="Arckit Arihant, AI/ML and backend developer, Bangalore, India" width="100%"></picture>
+</p>
 
-<p align="center"><a href="https://arckit11.github.io/Portfolio/"><img src="portfolio-button.svg" alt="Explore my interactive portfolio" width="340"></a></p>
+<p align="center">
+I build AI/ML and backend projects, with system design at their core.<br>
+I like testing what happens when things fail: faults, noisy data, replayed events.
+</p>
 
-I work on both sides: **AI and machine learning**, and **backend engineering**. I build models and systems, then try to break them to see whether their promises still hold.
+<p align="center">
+<a href="https://arckit11.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img src="profile/cards/link-portfolio-light.svg" alt="Portfolio" width="23%"></picture></a>
+<a href="https://github.com/arckit11"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" alt="GitHub" width="23%"></picture></a>
+<a href="https://www.linkedin.com/in/arckit-arihant/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" alt="LinkedIn" width="23%"></picture></a>
+<a href="mailto:aarckitar021@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" alt="Email" width="23%"></picture></a>
+</p>
 
-## ⭐ Featured project: [StayGone](https://github.com/arckit11/StayGone)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Best projects" width="100%"></picture>
+</p>
 
-**Does deleted user data come back?** StayGone deletes users from an app while things go wrong (late events, replays, crashes, outages, restored backups), then reads every data store to check what is still there.
+<p align="center">
+<a href="https://github.com/arckit11/StayGone"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-staygone-dark.svg"><img src="profile/cards/project-staygone-light.svg" alt="StayGone: Deletes users while things fail, then checks every store for them. 10 failure scenarios, 9 stores, guard libraries for Java and Python." width="100%"></picture></a>
+</p>
 
-```mermaid
-flowchart LR
-    A[Delete users] --> B[Inject a failure]
-    B --> C[Read every store]
-    C --> D[Report what survived]
-```
+<p align="center">
+<a href="https://github.com/arckit11/Ticket-Sale"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-surge-seat-dark.svg"><img src="profile/cards/project-surge-seat-light.svg" alt="Surge Seat: Flash-sale ticket booking that stays correct under injected faults." width="49%"></picture></a>
+<a href="https://github.com/arckit11/Orchestrix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-orchestrix-dark.svg"><img src="profile/cards/project-orchestrix-light.svg" alt="Orchestrix: Distributed job engine. Workers take over when one of them crashes." width="49%"></picture></a>
+<a href="https://github.com/arckit11/LLM-Observability"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-llm-observatory-dark.svg"><img src="profile/cards/project-llm-observatory-light.svg" alt="LLM Observatory: Cost, latency and traces for every language model call." width="49%"></picture></a>
+<a href="https://github.com/arckit11/Emotion-Classification-Fine-Tuning-Robustness-Evaluation"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-emotion-classifier-dark.svg"><img src="profile/cards/project-emotion-classifier-light.svg" alt="Emotion Classifier: LoRA fine-tuned DistilBERT, tested on seven kinds of noisy text." width="49%"></picture></a>
+</p>
 
-- **10 failure scenarios** against **9 stores**, including PostgreSQL, Kafka, Redis, MongoDB, Elasticsearch, S3 and vector databases
-- **3 deletion designs** compared: in a first one-seed smoke run, only the guarded design held in all 10 scenarios
-- Guard libraries for **Java and Python**, a web app, signed reports and a CI plugin
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack: Python, Java, TypeScript, PyTorch, scikit-learn, Hugging Face, FastAPI, Spring Boot, Kafka, PostgreSQL, Redis, Docker, React, Next.js, Prometheus, Grafana" width="100%"></picture>
+</p>
 
-`Java 21` `Python` `Kafka` `PostgreSQL` `Redis` `Docker`
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About: building AI/ML and backend projects; designing systems that keep working when parts fail; shipped StayGone: does deleted data come back?; shipped Surge Seat: a flash-sale booking engine; init: first project on GitHub" width="100%"></picture>
+</p>
 
-## 🤖 AI and machine learning
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Emotion classifier**](https://github.com/arckit11/Emotion-Classification-Fine-Tuning-Robustness-Evaluation) | LoRA fine-tuned DistilBERT with 80.4% test accuracy, tested on seven kinds of noisy text | PyTorch, Hugging Face |
-| [**LLM Observatory**](https://github.com/arckit11/LLM-Observability) | Tracing, cost and latency tracking for LLM calls | Python, FastAPI, Next.js |
-| [**Brain tumor detection**](https://github.com/arckit11/Brain-Tumor-Detection) | Four-class MRI classifier for learning, not for diagnosis | PyTorch, ResNet-50, Flask |
-| [**NeuroSense**](https://github.com/arckit11/NeuroSense-Autism-Screening) | Autism screening aid with explained results, not a diagnosis | scikit-learn, SHAP, Streamlit |
-
-## ⚙️ Backend
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Surge Seat**](https://github.com/arckit11/Ticket-Sale) | Flash-sale ticket booking that kept its four money and seat invariants under 10 injected faults on a single laptop | Java, Spring Boot, PostgreSQL, Redis, Kafka |
-| [**Orchestrix**](https://github.com/arckit11/Orchestrix) | Distributed job engine where other workers take over when one crashes | Java, Spring Boot, Kafka, PostgreSQL, Redis |
-| [**Income prediction API**](https://github.com/arckit11/income-prediction-api) | XGBoost model served as a validated REST API | Python, FastAPI, Docker |
-
-## 🧰 Toolbox
-
-**AI and ML:** PyTorch · scikit-learn · Hugging Face · LoRA · XGBoost · SHAP<br>
-**Backend:** Spring Boot · FastAPI · Flask · Kafka · PostgreSQL · Redis<br>
-**Languages:** Java · Python · TypeScript · SQL<br>
-**Frontend:** React · Next.js<br>
-**Tooling:** Docker · Prometheus · Grafana
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Everything up-to-date" width="100%"></picture>
+</p>
