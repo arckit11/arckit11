@@ -23,6 +23,10 @@ I like testing what happens when things fail: faults, noisy data, replayed event
 </p>
 
 <p align="center">
+<a href="https://github.com/arckit11/APIObserve"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-apiobserve-dark.svg"><img src="profile/cards/project-apiobserve-light.svg" alt="APIObserve: Watches API traffic live and uses ML to spot trouble before users feel it. Five modules: traffic, failures, anomalies, health score, alert priority." width="100%"></picture></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/arckit11/Ticket-Sale"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-surge-seat-dark.svg"><img src="profile/cards/project-surge-seat-light.svg" alt="Surge Seat: Flash-sale ticket booking that stays correct under injected faults." width="49%"></picture></a>
 <a href="https://github.com/arckit11/Orchestrix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-orchestrix-dark.svg"><img src="profile/cards/project-orchestrix-light.svg" alt="Orchestrix: Distributed job engine. Workers take over when one of them crashes." width="49%"></picture></a>
 <a href="https://github.com/arckit11/LLM-Observability"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-llm-observatory-dark.svg"><img src="profile/cards/project-llm-observatory-light.svg" alt="LLM Observatory: Cost, latency and traces for every language model call." width="49%"></picture></a>
