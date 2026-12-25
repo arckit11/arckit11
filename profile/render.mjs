@@ -190,21 +190,22 @@ function streak(t, d) {
   return card(t, 1280, 250, `${d.total} contributions in the past year, longest streak ${best[1]} days`, b);
 }
 
-const projectsHeading = (t) => card(t, 1280, 76, 'Best projects', heading(t, 30, 'projects', 'the five I would show first'));
+const projectsHeading = (t) => card(t, 1280, 76, 'Best projects', heading(t, 30, 'projects', `the ${['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven'][cfg.projects.length]} I would show first`));
 
 function project(t, p) {
-  const w = p.featured ? 1280 : 630, h = p.featured ? 220 : 230;
+  const big = p.featured || p.wide, w = big ? 1280 : 630, h = big ? 220 : 230;
   let b = sq(30, 34, 18, t.accent) + text(60, 51, p.name, { size: 28, bold: true, fill: t.text });
   if (p.featured) b += text(1250, 50, 'featured', { size: 17, fill: t.accent, anchor: 'end' });
-  p.lines.forEach((l, i) => { b += at('pop', 0.4 + i * 0.25, text(30, 96 + i * 30, l, { size: p.featured ? 21 : 20, fill: t.soft })); });
+  p.lines.forEach((l, i) => { b += at('pop', 0.4 + i * 0.25, text(30, 96 + i * 30, l, { size: big ? 21 : 20, fill: t.soft })); });
   let x = 30;
   p.tags.forEach((tag, i) => {
     const wt = tag.length * 10 + 26;
     b += at('flip', 1 + i * 0.15, `<rect x="${x}" y="${h - 72}" width="${wt}" height="34" rx="6" fill="${t.sq[0]}"/>` + text(x + wt / 2, h - 50, tag, { size: 16, fill: t.text, anchor: 'middle' }));
     x += wt + 10;
   });
-  b += sq(w - 130, h - 63, 14, t.sq[3]) + text(w - 108, h - 50, p.language, { size: 17, fill: t.soft });
-  if (p.featured) for (let c = 0; c < 9; c++) for (let r = 0; r < 4; r++)
+  const room = Math.max(108, p.language.length * 10.3 + 26);
+  b += sq(w - room - 22, h - 63, 14, t.sq[3]) + text(w - room, h - 50, p.language, { size: 17, fill: t.soft });
+  if (big) for (let c = 0; c < 9; c++) for (let r = 0; r < 4; r++)
     b += at('pop', (c + r) * 0.12, sq(1070 + c * 20, 78 + r * 20, 16, t.sq[(c * 3 + r * 5) % 5]));
   return card(t, w, h, `${p.name}: ${p.lines.join(' ')}`, b);
 }
@@ -240,7 +241,8 @@ for (const [name, draw] of Object.entries(cards))
 
 const pic = (name, alt, width) => `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" alt="${esc(alt)}" width="${width}"></picture>`;
 const projectLink = (p, width) => `<a href="https://github.com/${cfg.username}/${p.repo}">${pic(`project-${slug(p.name)}`, `${p.name}: ${p.lines.join(' ')}`, width)}</a>`;
-const [first, ...rest] = cfg.projects;
+// full-width cards first, the rest two to a row
+const wide = cfg.projects.filter((p) => p.featured || p.wide), rest = cfg.projects.filter((p) => !p.featured && !p.wide);
 const block = (...lines) => `<p align="center">\n${lines.join('\n')}\n</p>`;
 
 const parts = [
@@ -248,7 +250,7 @@ const parts = [
   `<p align="center">\n${cfg.intro.map(esc).join('<br>\n')}\n</p>`,
   block(...cfg.links.map(([name, url]) => `<a href="${url}">${pic(`link-${slug(name)}`, name, '23%')}</a>`)),
   block(pic('projects-heading', 'Best projects', '100%')),
-  block(projectLink(first, '100%')),
+  ...wide.map((p) => block(projectLink(p, '100%'))),
   block(...rest.map((p) => projectLink(p, '49%'))),
   block(pic('stack', `Tech stack: ${cfg.stack.map((s) => s[0]).join(', ')}`, '100%')),
   block(pic('about', `About: ${cfg.about.map((a) => a.msg).join('; ')}`, '100%')),
